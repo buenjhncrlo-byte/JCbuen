@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "carleditz-angas.vercel.app" }],
+      "destination": "https://jcbuen.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
